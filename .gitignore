@@ -1,0 +1,39 @@
+# Build directories
+Builds/LinuxMakefile/build/
+Builds/MacOSX/build/
+Builds/VisualStudio*/x64/
+Builds/VisualStudio*/Win32/
+Builds/VisualStudio*/.vs/
+Builds/VisualStudio*/*.user
+Builds/VisualStudio*/*.sdf
+Builds/VisualStudio*/*.opensdf
+
+# Temporary files
+*.o
+*.d
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE specific
+.vscode/
+.idea/
+*.xcuserdata
+*.xcworkspace/xcuserdata/
+
+# JUCE auto-generated (can be regenerated)
+Builds/LinuxMakefile/Makefile
+Builds/MacOSX/*.xcodeproj/
+Builds/VisualStudio*/*.vcxproj*
+Builds/VisualStudio*/*.sln
+
+# Temporary scripts
+fix_audio.sh
+/tmp/
+
+# Audio test files
+*.wav
+*.mp3
+*.aiff
